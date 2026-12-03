@@ -31,14 +31,14 @@
 ---
 
 ### 4. แหล่งที่มาของข้อมูล (Data Source)
-* **Dataset:** Hospital Beds Management Dataset (ประกอบด้วย 4 ตารางหลัก: `patients.csv`, `services_weekly.csv`, `staff.csv`, `staff_schedule.csv`)
-* **ลักษณะข้อมูล:** ข้อมูลการดำเนินงานรายสัปดาห์ (52 สัปดาห์) และข้อมูลผู้ป่วยรายบุคคลจำนวน 1,000 ราย สำหรับงาน Exploratory Data Analysis (EDA)
+* **Dataset:** Hospital Beds Management Dataset 
+* **Source**: Kaggle (https://www.kaggle.com/datasets/jaderz/hospital-beds-management)
 
 ---
 
 ### 5. Hospital Beds Dataset Data Dictionary
-
-#### ตารางที่ 1: `patients.csv` (ข้อมูลผู้ป่วย 1,000 ราย)
+** ประกอบด้วย 4 ตารางหลัก: `patients`, `services_weekly`, `staff.`, `staff_schedule`
+#### ตารางที่ 1: `patients` (ข้อมูลผู้ป่วย 1,000 ราย)
 | ชื่อคอลัมน์ (Column Name) | ประเภทข้อมูล (Data Type) | คำอธิบาย (Description) | ค่าที่เป็นไปได้ / ช่วงข้อมูล (Values / Range) |
 | :--- | :--- | :--- | :--- |
 | `patient_id` | String | รหัสประจำตัวผู้ป่วย | `PAT-xxxxxxxx` |
@@ -50,7 +50,7 @@
 | `satisfaction` | Integer | คะแนนความพึงพอใจของผู้ป่วย | 60 - 99 คะแนน |
 | `length_of_stay` | Integer (Created) | ระยะเวลาวันนอนโรงพยาบาล (คำนวณเพิ่ม) | 1 - 14 วัน |
 
-#### ตารางที่ 2: `services_weekly.csv` (ข้อมูลเตียงและบริการรายสัปดาห์ 208 แถว)
+#### ตารางที่ 2: `services_weekly` (ข้อมูลเตียงและบริการรายสัปดาห์ 208 แถว)
 | ชื่อคอลัมน์ (Column Name) | ประเภทข้อมูล (Data Type) | คำอธิบาย (Description) | ค่าที่เป็นไปได้ / ช่วงข้อมูล (Values / Range) |
 | :--- | :--- | :--- | :--- |
 | `week` | Integer | สัปดาห์ที่ของปี | 1 - 52 |
@@ -64,7 +64,7 @@
 | `staff_morale` | Integer | คะแนนขวัญกำลังใจของบุคลากร | 31 - 99 คะแนน |
 | `event` | Categorical | เหตุการณ์พิเศษที่เกิดขึ้นในสัปดาห์นั้น | `none`, `flu`, `donation`, `strike` |
 
-#### ตารางที่ 3 & 4: `staff.csv` (110 แถว) และ `staff_schedule.csv` (6,552 แถว)
+#### ตารางที่ 3 & 4: `staff` (110 แถว) และ `staff_schedule` (6,552 แถว)
 | ชื่อคอลัมน์ (Column Name) | ประเภทข้อมูล (Data Type) | คำอธิบาย (Description) | ค่าที่เป็นไปได้ / ช่วงข้อมูล (Values / Range) |
 | :--- | :--- | :--- | :--- |
 | `staff_id` | String | รหัสประจำตัวบุคลากร | `STF-xxxxxxxx` |
